@@ -1,41 +1,57 @@
+<div align="center">
 
-<div>
-    <img src="https://howsiwoo-7e4d4.web.app/img/HOMEMAIN_CONTENT_IMG.b546ffa0.png"/>
+### 안녕하세요, 우현진입니다 👋
+
+**Technical PM · AX Builder**
+
+12년차 웹 프론트엔드 · UI 경력
+
 </div>
 
-⚡ UI Stack ⚡<br/>
-<span><img src="https://img.shields.io/badge/Html5-E34F26?style=flat-square&logo=HTML5&logoColor=fff"></span>
-<span><img src="https://img.shields.io/badge/Css3-1572B6?style=flat-square&logo=CSS3&logoColor=fff"></span>
-<span><img src="https://img.shields.io/badge/Javascript-F7DF1E?style=flat-square&logo=JavaScript&logoColor=fff"></span>
-<span><img src="https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=Sass&logoColor=fff"></span> 
-<span><img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=React&logoColor=fff"></span>
-<span><img src="https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=Vue.js&logoColor=fff"></span>
-<span><img src="https://img.shields.io/badge/Webpack-8DD6F9?style=flat-square&logo=Webpack&logoColor=fff"></span>
-<span><img src="https://img.shields.io/badge/Babel-F9DC3E?style=flat-square&logo=Babel&logoColor=fff"></span>
-<span><img src="https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jQuery&logoColor=fff"></span>
+12년간 웹 프론트엔드와 UI를 만들어 왔습니다. 지금은 그 경험을 발판으로 **문제 정의 → 프로세스 설계 → PRD → 빠른 프로토타이핑 → 정량 성과 검증**을 한 흐름으로 주도합니다. 화면을 만드는 데서 끝내지 않고, 이 일을 왜 자동화해야 하는지를 먼저 묻고 LLM·자동화 기술을 골라 실제로 동작하는 도구로 증명하는 일을 하고 있습니다. 현재 게임덱스 웹서비스팀에서 Nuxt 기반 웹 서비스 프론트엔드를 맡고 있습니다.
 
-🌱 Tool 🌱<br/>
-<span><img src="https://img.shields.io/badge/VSCODE-5C2D91?style=flat-square&logo=Visual Studio&logoColor=fff"></span>
-<span><img src="https://img.shields.io/badge/Prettier-F7B93E?style=flat-square&logo=Prettier&logoColor=fff"></span>
-<span><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=GitHub&logoColor=fff"></span>
-<span><img src="https://img.shields.io/badge/SVN-809CC9?style=flat-square&logo=Subversion&logoColor=fff"></span>
-<span><img src="https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=Adobe Photoshop&logoColor=fff"></span>
-<span><img src="https://img.shields.io/badge/Trello-0052CC?style=flat-square&logo=Trello&logoColor=fff"></span>
-<span><img src="https://img.shields.io/badge/Google Sheets-34A853?style=flat-square&logo=Google Sheets&logoColor=fff"></span>
+## Core Focus
+
+- **비즈니스 문제 정의 · 프로세스 설계** — AS-IS/TO-BE 흐름을 그리고, 무엇을 자동화하고 무엇을 남길지 정리해 PRD로 합의합니다.
+- **AI/AX 업무 자동화 기획 · 프로토타이핑** — LLM · Codex로 빠르게 만들어 보고, UI/FE 관점에서 직접 검수해 쓸 만한 수준까지 끌어올립니다.
+- **웹 서비스 구조 설계 · 협업 리딩** — Nuxt · Vue · React · TypeScript로 화면 구조와 상태 흐름을 설계하고, 기획·디자인·백엔드와 맞춰 일정을 굴립니다.
+
+## Featured Project
+
+### AX Workhub · `In Progress`
+`Nuxt` `TypeScript` `Jira API` `AI`
+
+반복적인 Jira 업무보고, 팀원별 리소스 관리, 프로젝트 현황 취합을 한곳에서 자동화하는 업무 허브입니다.
+문제 정의와 PRD, 화면 설계, 프론트엔드 구현까지 직접 진행하고 있으며, 현재 Vercel 배포 세팅과 도입 전후 성과 검증을 진행 중입니다.
+
+## Tech Stack
+
+**Frontend**
+
+![Nuxt.js](https://img.shields.io/badge/Nuxt.js-00DC82?style=flat-square&logo=nuxt&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white)
+
+**PM · AX · Collaboration**
+
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
+![Slack](https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=slack&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+## Links
+
+- **Portfolio** — [howsiwoo-7e4d4.web.app](https://howsiwoo-7e4d4.web.app/)
+
+<div align="center">
 
 [![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fhowsiwoo1989%2Fhit-counter&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false)](https://github.com/howsiwoo1989)
 
-<!--
-**howsiwoo1989/howsiwoo1989** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
