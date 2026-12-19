@@ -24,6 +24,14 @@
 반복적인 Jira 업무보고, 팀원별 리소스 관리, 프로젝트 현황 취합을 한곳에서 자동화하는 업무 허브입니다.
 문제 정의와 PRD, 화면 설계, 프론트엔드 구현까지 직접 진행하고 있으며, 현재 Vercel 배포 세팅과 도입 전후 성과 검증을 진행 중입니다.
 
+### InsightClip (News Clipping Automation) · `Live Demo`
+`Next.js` `TypeScript` `Cheerio` `Readability` `Browser Print PDF`
+
+비개발자 실무자가 매일 1시간 이상 소요하던 뉴스 클리핑 → A4 PDF 작성 반복 업무를 하루 만에 자동화한 포트폴리오 데모입니다.
+기존 PDF 양식을 100% 동일하게 유지하기 위해 서버리스 PDF 생성 대신 `window.print()`와 `@media print` 방식으로 설계해 소요 시간을 **60분+ → 10분 이내**로 단축하도록 구현했습니다(외부 공개용으로 샘플 데이터 모드로 구성).
+
+[Live Demo](https://news-clipping-demo.vercel.app) · [GitHub](https://github.com/howsiwoo1989/news-clipping-demo)
+
 ## Tech Stack
 
 **Frontend**
