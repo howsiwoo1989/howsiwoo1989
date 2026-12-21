@@ -18,11 +18,13 @@
 
 ## Featured Project
 
-### AX Workhub · `In Progress`
-`Nuxt` `TypeScript` `Jira API` `AI`
+### AX Workhub · `Live Demo`
+`Nuxt` `TypeScript` `Jira` `AI Evaluation`
 
 반복적인 Jira 업무보고, 팀원별 리소스 관리, 프로젝트 현황 취합을 한곳에서 자동화하는 업무 허브입니다.
-문제 정의와 PRD, 화면 설계, 프론트엔드 구현까지 직접 진행하고 있으며, 현재 Vercel 배포 세팅과 도입 전후 성과 검증을 진행 중입니다.
+문제 정의와 PRD, 화면 설계, 오프라인 AI 평가(사실 보존 132/132 · 100%, p95 1.83초) 및 보안·인수인계 정책 설계까지 직접 진행했으며, 사내 데이터 보호를 위해 데모는 규칙 기반(Mock)으로 동작하도록 구성했습니다.
+
+[Live Demo](https://ax-workhub-tau.vercel.app) · [GitHub](https://github.com/howsiwoo1989/ax-workhub)
 
 ### InsightClip (News Clipping Automation) · `Live Demo`
 `Next.js` `TypeScript` `Cheerio` `Readability` `Browser Print PDF`
