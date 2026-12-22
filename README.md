@@ -34,6 +34,14 @@
 
 [Live Demo](https://news-clipping-demo.vercel.app) · [GitHub](https://github.com/howsiwoo1989/news-clipping-demo)
 
+### Enterprise Knowledge MCP
+`TypeScript` `MCP Server` `stdio` `Node.js` `Knowledge Graph`
+
+IT 프로젝트 관리·QA 지식(기획서·요구사항·이슈·TC)을 그래프로 연결해 조회하는 **읽기 전용 TypeScript stdio MCP Server** 포트폴리오입니다.
+완전 합성 데이터(노드 36개 · 관계 48개)를 사용하며, 외부 LLM·외부 시스템 연결 없이 결정론적 그래프 탐색으로 핵심 Tool 4개(검색 · 영향 분석 · 누락 탐지 · 근거 추적)를 제공합니다. 테스트 47개와 정답 17개 동등 비교로 동작을 검증했습니다.
+
+[GitHub](https://github.com/howsiwoo1989/enterprise-knowledge-mcp)
+
 ## Tech Stack
 
 **Frontend**
