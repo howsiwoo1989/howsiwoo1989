@@ -1,6 +1,6 @@
 <div align="center">
 
-### 안녕하세요, 우현진입니다 👋
+### 안녕하세요, 우현진입니다
 
 **Technical PM · AX Builder**
 
