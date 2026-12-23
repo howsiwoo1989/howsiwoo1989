@@ -26,14 +26,6 @@
 
 [Live Demo](https://ax-workhub-tau.vercel.app) · [GitHub](https://github.com/howsiwoo1989/ax-workhub)
 
-### InsightClip (News Clipping Automation) · `Live Demo`
-`Next.js` `TypeScript` `Cheerio` `Readability` `Browser Print PDF`
-
-비개발자 실무자가 매일 1시간 이상 소요하던 뉴스 클리핑 → A4 PDF 작성 반복 업무를 하루 만에 자동화한 포트폴리오 데모입니다.
-기존 PDF 양식을 100% 동일하게 유지하기 위해 서버리스 PDF 생성 대신 `window.print()`와 `@media print` 방식으로 설계해 소요 시간을 **60분+ → 10분 이내**로 단축하도록 구현했습니다(외부 공개용으로 샘플 데이터 모드로 구성).
-
-[Live Demo](https://news-clipping-demo.vercel.app) · [GitHub](https://github.com/howsiwoo1989/news-clipping-demo)
-
 ### Enterprise Knowledge MCP
 `TypeScript` `MCP Server` `stdio` `Node.js` `Knowledge Graph`
 
@@ -41,6 +33,22 @@ IT 프로젝트 관리·QA 지식(기획서·요구사항·이슈·TC)을 그래
 완전 합성 데이터(노드 36개 · 관계 48개)를 사용하며, 외부 LLM·외부 시스템 연결 없이 결정론적 그래프 탐색으로 핵심 Tool 4개(검색 · 영향 분석 · 누락 탐지 · 근거 추적)를 제공합니다. 테스트 47개와 정답 17개 동등 비교로 동작을 검증했습니다.
 
 [GitHub](https://github.com/howsiwoo1989/enterprise-knowledge-mcp)
+
+### AI Routing Decision Board · `Live Demo`
+`Next.js` `TypeScript` `LLM Eval` `FinOps`
+
+모든 AI 요청에 가장 비싼 모델을 써야 하는지 **비용·지연·정확도·실패의 심각도**를 같은 조건에서 비교하는 FinOps / Eval 의사결정 콘솔입니다.
+완전 합성 `synthetic-v1.0`(40건)과 OpenAI 로컬 1회 실측 `real-eval-v1.0`(`gpt-4o-mini` / `gpt-4o`, 40건 × 2개 모델 **80/80 성공**, 예시 단가 기준 약 $0.057)을 전환해 비교하며, 실측에서 하이브리드 라우팅의 **비용 48.94% 절감 · 규칙 채점 정확도 82.5% · 거절 실패 6→2건**을 확인했습니다. 다만 1회 측정·예시 단가·규칙 기반 자동 채점이라는 한계와 합성 데이터 기반 기술 PoC라는 점을 함께 명시했습니다(공개 앱은 정적 JSON 표시로 방문자 API 호출 0회).
+
+[Live Demo](https://ai-routing-decision-board.vercel.app) · [GitHub](https://github.com/howsiwoo1989/ai-routing-decision-board)
+
+### InsightClip (News Clipping Automation) · `Live Demo`
+`Next.js` `TypeScript` `Cheerio` `Readability` `Browser Print PDF`
+
+비개발자 실무자가 매일 1시간 이상 소요하던 뉴스 클리핑 → A4 PDF 작성 반복 업무를 하루 만에 자동화한 포트폴리오 데모입니다.
+기존 PDF 양식을 100% 동일하게 유지하기 위해 서버리스 PDF 생성 대신 `window.print()`와 `@media print` 방식으로 설계해 소요 시간을 **60분+ → 10분 이내**로 단축하도록 구현했습니다(외부 공개용으로 샘플 데이터 모드로 구성).
+
+[Live Demo](https://news-clipping-demo.vercel.app) · [GitHub](https://github.com/howsiwoo1989/news-clipping-demo)
 
 ## Tech Stack
 
