@@ -40,6 +40,8 @@ IT 프로젝트 관리·QA 지식(기획서·요구사항·이슈·TC)을 그래
 모든 AI 요청에 가장 비싼 모델을 써야 하는지 **비용·지연·정확도·실패의 심각도**를 같은 조건에서 비교하는 FinOps / Eval 의사결정 콘솔입니다.
 완전 합성 `synthetic-v1.0`(40건)과 OpenAI 로컬 1회 실측 `real-eval-v1.0`(`gpt-4o-mini` / `gpt-4o`, 40건 × 2개 모델 **80/80 성공**, 예시 단가 기준 약 $0.057)을 전환해 비교하며, 실측에서 하이브리드 라우팅의 **비용 48.94% 절감 · 규칙 채점 정확도 82.5% · 거절 실패 6→2건**을 확인했습니다. 다만 1회 측정·예시 단가·규칙 기반 자동 채점이라는 한계와 합성 데이터 기반 기술 PoC라는 점을 함께 명시했습니다(공개 앱은 정적 JSON 표시로 방문자 API 호출 0회).
 
+**거버넌스·HITL 샌드박스** [`/governance`](https://ai-routing-decision-board.vercel.app/governance): 합성 요청 → PII 마스킹 → 정책 라우팅 → 출처 검증·사람 승인 → 마스킹 감사 로그 5단계와 HITL 승인 대기함을 체험합니다(원문 미저장·실제 발송 없음).
+
 [Live Demo](https://ai-routing-decision-board.vercel.app) · [GitHub](https://github.com/howsiwoo1989/ai-routing-decision-board)
 
 ### InsightClip (News Clipping Automation) · `Live Demo`
